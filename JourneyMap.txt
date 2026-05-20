@@ -1,0 +1,56 @@
+Part of successful solution creation is a tool called a user journey map.
+A user journey map is like a roadmap that shows the path a person takes when using a product or service. It helps us understand how users feel and what they do at each step of their experience. By using this map, we can see where users might face challenges or have positive experiences and make improvements accordingly.
+
+When designing the best user experiences, it’s important to understand and visualize the user experience a customer has when they interact with your product or service. This helps to identify pain points, opportunities for improvement, and moments that matter to users.
+
+
+
+
+
+Chapter 1: Intro
+0:022 secondsHi, I’m Megan Grocki from Madpow, and today I will be showing you how to create customer journey maps.
+0:1313 secondsJourney maps are a visual interpretation of an individual’s relationship with an organization, service, product or brand, over time and across channels.
+Chapter 2: What Are Customer Journey Maps
+0:2424 secondsA journey map helps us explore answers to the “what ifs” that arise during research and conceptual design.
+0:3030 secondsThey should include items like personas; a timeline; the emotions being felt by customers; touchpoints, and channels—where the interactions are taking place.
+Chapter 3: How To Create A Customer Journey Map
+0:4343 secondsSo how does one create a customer journey map? There are nine key steps. Number 1. Review goals for the product or service.
+0:5353 secondsNumber 2. Gather our research. Some of my favorite research methods include customer
+0:5959 secondsinterviews, contextual inquiry, customer surveys, customer support logs, web analytics, social media, and competitive intelligence.
+1:101 minute, 10 secondsNumber 3. Generate a list of customer touchpoints, and the channels on which those touchpoints occur. For example, the touchpoint could be “pay a bill”, and the channels associated
+1:201 minute, 20 secondswith that touchpoint could be “pay online”, “pay via mail”, or “pay in person”.
+Chapter 4: How To Create An Empathy Map
+1:261 minute, 26 secondsNumber 4. Conduct an exercise called an Empathy Map. Empathy maps depict the various facets
+1:331 minute, 33 secondsof a persona and his or her experiences in a given scenario. The goal of the Empathy Map is to get a sense of how it feels to be that customer in this experience.
+1:441 minute, 44 secondsNumber 5. Brainstorm with what we call “lenses”. This means we generate ideas in a short period
+1:501 minute, 50 secondsof time with words representing key concepts, brand attributes or mindsets that help us look at a problem in a different way.
+1:581 minute, 58 secondsNumber 6. Complete an affinity diagram, where we organize ideas and find cohesion in the team’s concepts. It helps us focus on the right solutions for this audience.
+Chapter 5: How To Create The Journey
+2:092 minutes, 9 secondsNumber 7. This is the part you’ve been waiting for … sketching the journey. This is where we put together all the ideas the team generated for how to improve the future customer journey.
+2:192 minutes, 19 secondsGet creative with how you lay it out – there is no one way of sketching a customer journey.
+2:242 minutes, 24 secondsNumber 8. Refine and digitize. If visual design isn’t your strong suite, consider collaborating with someone who can turn your journey map into an impressive artifact.
+2:352 minutes, 35 secondsAnd lastly, Number 9 is to share them with zeal. Shout from the rooftops and display them prominently in common areas.
+2:422 minutes, 42 secondsThat’s all—I hope you’ve found this useful, and best of luck in creating your own journey maps.
+
+
+
+
+
+Define the Purpose
+Before diving into user journey mapping, first revisit your goal for creating the product or service in the first place. Why did you develop it, who will it serve and how it will offer this service?
+Gather User Insights
+This stage focuses on understanding the users’ needs, motivations, and pain points before they engage with the product or service. User needs and pain points can be included here to capture the initial insights and understanding of what users are looking for and the challenges they face. (You will focus on this step two pages from now, in an upcoming activity).
+Generate a List of User Touch Points
+Start by listing all the touch points a user interacts with when engaging with your solution (product or service). Touch points include website visits, social media interactions, customer support calls, physical store visits, and more. Capture every step of the user’s journey, from initial awareness to post-purchase interactions. User needs and pinpoint statements can be included at each touchpoint to identify specific user requirements and expectations during those interactions.
+Create an Empathy Map
+Create an empathy map to highlight user actions at each touch point. This will show each user’s experience and how they feel interacting with your product. What are they doing, thinking, or feeling? Add these actions and emotions as data points aligned with the touch points on the timeline. This helps capture the user’s mindset and experiences throughout their journey.
+Brainstorm and Highlight Challenges and Opportunities
+Identify bottlenecks and areas where the user might face difficulties or frustrations while using your solution. Mark them on the user journey map. Also, identify opportunities to improve the user experience or add value at specific touch points. Highlight these as well.
+Complete an Affinity Diagram
+This will help organize user insights, identify pain points, and decision making, and foster collaboration among teams.
+Create a Visual Representation
+Choose a format for your user journey map. It can be a simple linear timeline or a more complex diagram. Draw a horizontal line representing the timeline of the user journey. Mark key touchpoints along this line.
+Refine and Digitize
+Make your visual clear and captivating for the audience.
+Share Your User Journey Map
+Share the user journey map with stakeholders, designers, or other team members. Seek feedback and validation of the map’s accuracy and insights. Iterate and refine the map based on the feedback received.
